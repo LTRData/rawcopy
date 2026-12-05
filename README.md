@@ -4,6 +4,10 @@ A Windows command-line utility for copying bytes between files, disk devices, pi
 
 The Visual C++ project builds [rawcopy.cpp](rawcopy.cpp). The other `rawcopy*.cpp` files are retained variants and are not compiled by that project.
 
+rawcopy remains in practical use. Its historical source variants and toolset configurations should not be confused with a current runtime support guarantee.
+
+Development guidance: [AGENTS.md](AGENTS.md), [BUILD.md](BUILD.md), [CONTRIBUTING.md](CONTRIBUTING.md), [ARCHITECTURE.md](ARCHITECTURE.md).
+
 ## Usage
 
 ```text
